@@ -1,0 +1,10 @@
+{
+  "name": "hireflow-demo-app",
+  "version": "1.0.0",
+  "description": "Lightweight local HireFlow job portal demo application for Playwright QA automation practice.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

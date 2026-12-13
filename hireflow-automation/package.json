@@ -1,0 +1,16 @@
+{
+  "name": "hireflow-automation",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Playwright Test (JavaScript / CommonJS) QA automation framework for the HireFlow job portal.",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:all-browsers": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
